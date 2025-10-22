@@ -1,0 +1,26 @@
+import java.time.LocalDate;
+
+public class Group {
+
+    String groupName;
+    LocalDate startDate;
+    String mentor;
+    Person[] people;
+
+
+
+    public Group(String groupName, LocalDate startDate, String mentor, Person[] people) {
+        this.groupName = groupName;
+        this.startDate = startDate;
+        this.mentor = mentor;
+        this.people = people;
+    }
+
+    public void getInfo() {
+        System.out.println("group name: "+groupName+"\nstart date: "+startDate+"\nmentor: "+mentor);
+        for (Person peopl : people) {
+            peopl.getInfo();
+        }
+        System.out.println();
+    }
+}
